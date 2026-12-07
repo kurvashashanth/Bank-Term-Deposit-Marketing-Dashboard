@@ -63,4 +63,3 @@ This dashboard helps banking and marketing teams understand customer preferences
 
 **Kurva Shashanth Kumar**
 
-B.Sc. Computer Science |
